@@ -18,7 +18,7 @@ Hanya dua perintah yang diketik di terminal: `./altis-init`, lalu `docker compos
 
 > **Image resmi** ada di Docker Hub: [`arjunaayasa/altis`](https://hub.docker.com/r/arjunaayasa/altis), untuk
 > `linux/amd64` dan `linux/arm64`. Image itu dibangun dari zip rilis yang ditandatangani, dengan `docker/Dockerfile`
-> repositori ini. Setiap rilis punya tag versinya sendiri (`arjunaayasa/altis:0.1.0`), dan `arjunaayasa/altis:latest`
+> repositori ini. Setiap rilis punya tag versinya sendiri (`arjunaayasa/altis:0.1.1`), dan `arjunaayasa/altis:latest`
 > menunjuk rilis terbaru. **Pakai tag versi, bukan `latest`** (lihat langkah 2a).
 
 ## 1. `./altis-init`
@@ -59,7 +59,7 @@ Aturan `.env`:
 dengan versi rilis terbaru (lihat halaman Releases GitHub atau daftar tag di Docker Hub), misalnya:
 
 ```sh
-ALTIS_IMAGE=arjunaayasa/altis:0.1.0
+ALTIS_IMAGE=arjunaayasa/altis:0.1.1
 ```
 
 Pakai tag versi seperti ini, bukan `arjunaayasa/altis:latest`. Dengan tag versi, `docker compose pull` hanya membawa

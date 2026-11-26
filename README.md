@@ -6,7 +6,7 @@ ALTIS adalah sistem otomasi perpustakaan modern yang Anda pasang di server sendi
 untuk perpustakaan sekolah, kampus, dan umum. Edisi Komunitas bersifat sumber terbuka di bawah lisensi
 [AGPL-3.0-only](LICENSE).
 
-> **Pra-1.0.** Rilis pertama: [0.1.0](https://github.com/arjunaayasa/altis/releases). API dan skema masih dapat berubah
+> **Pra-1.0.** Rilis terbaru: [0.1.1](https://github.com/arjunaayasa/altis/releases). API dan skema masih dapat berubah
 > antar versi pra-1.0.
 
 ![Beranda situs perpustakaan contoh "Taman Baca Kali Bening" di ALTIS: slider foto ruang baca penuh dengan teks di atas foto, menu situs, tombol mode gelap, dan pita cari katalog](docs/img/opac-beranda.jpg)
@@ -82,7 +82,7 @@ Pakai image resmi [`arjunaayasa/altis`](https://hub.docker.com/r/arjunaayasa/alt
 
 1. Salin berkas folder [`docker/`](docker/) ke satu folder di server, lalu jalankan `./altis-init` (menulis `.env`
    dan menampilkan kode pemasangan).
-2. Di `.env`, hapus tanda `#` di depan `ALTIS_IMAGE` dan isi versi rilis terbaru (misalnya `arjunaayasa/altis:0.1.0`).
+2. Di `.env`, hapus tanda `#` di depan `ALTIS_IMAGE` dan isi versi rilis terbaru (misalnya `arjunaayasa/altis:0.1.1`).
 3. `docker compose pull && docker compose up -d`, lalu pasang proxy TLS di depannya.
 4. Buka `https://<domain>/install`.
 
@@ -150,7 +150,7 @@ Edisi dengan modul dan layanan tambahan akan menyusul; Edisi Komunitas tetap AGP
 ALTIS (Arsya Library Tracking Information System), Community Edition, is a modern self-hosted library automation
 system: an alternative to SLiMS for school, academic and public libraries, under [AGPL-3.0-only](LICENSE).
 
-> **Pre-1.0.** First release: [0.1.0](https://github.com/arjunaayasa/altis/releases). The API and schema may still
+> **Pre-1.0.** Latest release: [0.1.1](https://github.com/arjunaayasa/altis/releases). The API and schema may still
 > change between pre-1.0 versions.
 
 ### Screenshots
@@ -195,7 +195,7 @@ zips are signed with the Community Edition release keys (fingerprints in
 evaluation only, never for real data; a fork that publishes its own releases uses its own keys
 ([docs/ops/release-signing.md](docs/ops/release-signing.md)). With Docker, use the official image
 [`arjunaayasa/altis`](https://hub.docker.com/r/arjunaayasa/altis) on Docker Hub: copy `docker/` and run `./altis-init`,
-in `.env` remove the `#` before `ALTIS_IMAGE` and set the latest release (such as `arjunaayasa/altis:0.1.0`), run `docker compose pull && docker compose up -d` behind a TLS
+in `.env` remove the `#` before `ALTIS_IMAGE` and set the latest release (such as `arjunaayasa/altis:0.1.1`), run `docker compose pull && docker compose up -d` behind a TLS
 proxy and open `https://<domain>/install` (building the image from the release zip is still possible). The install
 guides are in Indonesian:
 [Docker](docs/install/docker.md), [cPanel](docs/install/cpanel.md), [CloudLinux](docs/install/cloudlinux.md),
